@@ -1,0 +1,50 @@
+[verbs]
+meebrengen = "to bring along"
+opruimen = "to tidy up"
+overleggen = "to consult, to discuss"
+parkeren = "to park"
+plaatsvinden = "to take place"
+regelen = "to arrange"
+slagen = "to pass (an exam)"
+uitnodigen = "to invite"
+versieren = "to decorate"
+zakken = "to fail (an exam)"
+
+[nouns]
+ballon = { en = "balloon", article = "de" }
+borrel = { en = "get-together", article = "de" }
+diploma_uitreiking = { en = "graduation ceremony", article = "de" }
+drukte = { en = "crowd", article = "de" }
+frisdrank = { en = "soft drink", article = "de" }
+gast = { en = "guest", article = "de" }
+leerling = { en = "student, pupil", article = "de" }
+school = { en = "school", article = "de" }
+schoonmaker = { en = "cleaner", article = "de" }
+slinger = { en = "streamer", article = "de" }
+taakverdeling = { en = "division of tasks", article = "de" }
+uitnodiging = { en = "invitation", article = "de" }
+verzorger = { en = "carer", article = "de" }
+zaal = { en = "room", article = "de" }
+feestzaal = { en = "party room", article = "de" }
+budget = { en = "budget", article = "het" }
+nootje = { en = "nut", article = "het" }
+paar = { en = "couple", article = "het" }
+voordeel = { en = "advantage", article = "het" }
+vwo = { en = "pre-university education", article = "het" }
+
+[adjectives]
+aanwezig = "present"
+geschikt = "suitable"
+ideaal = "ideal"
+officieel = "official"
+totaal = "total"
+
+[other_words]
+eigen = "own"
+extra = "extra"
+gauw = "soon"
+helaas = "unfortunately"
+wegens = "due to, because of"
+
+[collocations]
+zo_snel_mogelijk = "as soon as possible"

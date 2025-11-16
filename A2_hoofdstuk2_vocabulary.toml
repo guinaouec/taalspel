@@ -1,0 +1,62 @@
+# Hoofdstuk 2 Vocabulary
+
+# ===== Verbs =====
+[verbs]
+appen = "to text"
+chatten = "to chat"
+doorhalen_ik_haal_door = "to cross out (I cross out)"
+downloaden = "to download"
+duren = "to last"
+zich_inschrijven_je_in_te_schrijven = "to register"
+klikken = "to click"
+proberen = "to try"
+verbeteren = "to improve"
+verzenden = "to send"
+
+# ===== Nouns =====
+[nouns]
+bijbaan = { en = "side job", article = "de" }
+eigenschap = { en = "quality", article = "de" }
+opleiding = { en = "education, training", article = "de" }
+talenkennis = { en = "knowledge of languages", article = "de" }
+verpleegkundige = { en = "nurse", article = "de" }
+vrijwilliger = { en = "volunteer", article = "de" }
+werkdag = { en = "working day", article = "de" }
+werkervaring = { en = "work experience", article = "de" }
+werktijd = { en = "working hours", article = "de" }
+beroep = { en = "profession", article = "het" }
+cv = { en = "CV", article = "het" }
+diploma = { en = "diploma", article = "het" }
+inschrijfformulier = { en = "registration form", article = "het" }
+uitzendbureau = { en = "temporary employment agency", article = "het" }
+vrijwilligerswerk = { en = "volunteer work", article = "het" }
+
+# ===== Adjectives =====
+[adjectives]
+actief = "active"
+beleefd = "polite"
+beschikbaar = "available"
+duidelijk = "clear"
+flexibel = "flexible"
+fulltime = "full-time"
+parttime = "part-time"
+positief = "positive"
+rustig = "calm"
+sociaal = "social"
+vriendelijk = "friendly"
+zelfstandig = "independent"
+
+# ===== Other Words =====
+[other_words]
+genoeg = "enough"
+in_deeltijd = "part-time"
+wat_voor = "what kind of"
+niet_van_toepassing = "not applicable"
+op_zoek_naar = "looking for"
+
+# ===== Sentences, Questions, and Idioms =====
+[sentences]
+bedankt_voor_uw_tijd = "thank you for your time"
+kunt_u_mij_helpen = "Can you help me?"
+met_vriendelijke_groet = "Kind regards"
+wat_kan_ik_voor_u_doen = "How can I help you?"

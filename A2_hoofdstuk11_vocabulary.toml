@@ -1,0 +1,71 @@
+# Hoofdstuk 5 Vocabulary
+
+# ===== Verbs =====
+[verbs]
+afgeven = "to hand in"
+afrekenen = "to pay"
+inloggen = "to log in"
+passen = "to try on"
+retourneren = "to return"
+rondkijken = "to look around"
+terugbrengen = "to return"
+terugsturen = "to send back"
+uittrekken = "to take off"
+uitprinten = "to print out"
+
+# ===== Nouns =====
+[nouns]
+aanbieding = { en = "special offer", article = "de" }
+betaling = { en = "payment", article = "de" }
+bezorging = { en = "delivery", article = "de" }
+bon = { en = "receipt; voucher", article = "de" }
+kassabon = { en = "receipt", article = "de" }
+tegoedbon = { en = "credit note", article = "de" }
+blouse = { en = "blouse", article = "de" }
+dame = { en = "lady", article = "de" }
+heer = { en = "man", article = "de" }
+kaart = { en = "card", article = "de" }
+klantenkaart = { en = "loyalty card", article = "de" }
+kleur = { en = "colour", article = "de" }
+maat = { en = "size", article = "de" }
+paskamer = { en = "fitting room", article = "de" }
+spijkerbroek = { en = "(pair of) jeans", article = "de" }
+trui = { en = "sweater; jumper", article = "de" }
+etiket = { en = "label", article = "het" }
+pakket = { en = "package", article = "het" }
+postkantoor = { en = "post office", article = "het" }
+winkelmandje = { en = "shopping basket", article = "het" }
+
+# ===== Adjectives =====
+[adjectives]
+afgeprijsd = "reduced (in price)"
+bruin = "brown"
+eerlijk = "honest"
+fel = "bright"
+geel = "yellow"
+lelijk = "ugly"
+licht = "light"
+prachtig = "beautiful"
+strak = "tight"
+uitverkocht = "sold out"
+zwart = "black"
+
+# ===== Other Words =====
+[other_words]
+eigenlijk = "actually"
+
+# ===== Collocations =====
+[collocations]
+in_de_aanbieding = "on special offer"
+in_de_mode_zijn = "to be fashionable"
+naar_keuze = "of one's choice; here: any"
+
+# ===== Sentences, Questions, and Idioms =====
+[sentences]
+gaat_het_zo_mee = "Would you like a bag?"
+ja_hoor = "No, thanks."
+hoe_staat_de_broek = "How do the trousers look?"
+de_broek_staat_je_goed = "The trousers look good on you."
+hoe_zit_de_broek = "How do the trousers fit?"
+de_broek_zit_lekker = "The trousers are comfortable."
+smaken_verschillen = "There’s no accounting for tastes."

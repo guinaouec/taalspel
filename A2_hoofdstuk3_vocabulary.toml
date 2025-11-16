@@ -1,0 +1,58 @@
+# Hoofdstuk 3 Vocabulary
+
+# ===== Verbs =====
+[verbs]
+zich_aanmelden = "to sign up"
+begrijpen = "to understand"
+betekenen = "to mean"
+durven = "to dare"
+uitleggen = "to explain"
+vergeten = "to forget"
+verstaan = "to hear; to understand"
+
+# ===== Nouns =====
+[nouns]
+betekenis = { en = "meaning", article = "de" }
+bedoeling = { en = "purpose", article = "de" }
+ruzie = { en = "argument, fight", article = "de" }
+uitleg = { en = "explanation", article = "" }
+presentatie = { en = "presentation", article = "de" }
+volwassene = { en = "adult", article = "de" }
+voorwaarde = { en = "condition", article = "de" }
+onderwerp = { en = "subject", article = "het" }
+taalmaatje = { en = "language buddy", article = "de" }
+vertrouwen = { en = "confidence, trust", article = "het" }
+
+# ===== Adjectives =====
+[adjectives]
+bang = "afraid"
+boos = "angry"
+eenzaam = "lonely"
+formeel = "formal"
+hard = "hard"
+ingewikkeld = "complicated"
+langzaam = "slow"
+negatief = "negative"
+simpel = "simple"
+somber = "down, depressed"
+verschrikkelijk = "terrible"
+vervelend = "annoying"
+zenuwachtig = "nervous"
+
+# ===== Other Words =====
+[other_words]
+dichtbij = "close"
+eenmaal = "once, one time"
+helemaal_niet = "not at all"
+
+# ===== Collocations =====
+[collocations]
+in_de_praktijk = "in practice"
+je_best_doen = "to do one's best"
+ruzie_maken_met = "to argue with"
+ruzie_maken_over = "to argue about"
+uit_het_hoofd_leren = "to learn by heart"
+
+# ===== Sentences, Questions, and Idioms =====
+[sentences]
+wat_is_er_aan_de_hand = "what is going on?"

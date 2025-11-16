@@ -1,0 +1,87 @@
+# Hoofdstuk 1 Vocabulary
+
+# ===== Verbs =====
+[verbs]
+doen = "to put"
+halen = "to (go and) get"
+hangen = "to hang"
+horen_bij = "to belong to"
+leggen = "to lay"
+liggen = "to lie"
+tutoyeren = "to address somebody with jij"
+zetten = "to put"
+zitten = "to sit"
+ik_ben_gebleven_blijven = "I stayed, I have stayed (to stay)"
+ik_ben_geworden_worden = "I became, I have become (to become)"
+het_vindt_plaats_plaatsvinden = "it takes place (to take place)"
+
+# ===== Nouns =====
+[nouns]
+bibliotheek = { en = "library", article = "de" }
+file = { en = "traffic jam", article = "de" }
+gitaar = { en = "guitar", article = "de" }
+grond = { en = "ground, floor", article = "de" }
+jas = { en = "coat", article = "de" }
+jongen = { en = "boy", article = "de" }
+kapstok = { en = "coat rack", article = "de" }
+klok = { en = "clock", article = "de" }
+lamp = { en = "lamp", article = "de" }
+lip = { en = "lip", article = "de" }
+muur = { en = "wall", article = "de" }
+onbekende = { en = "stranger", article = "de" }
+regen = { en = "rain", article = "de" }
+rijst = { en = "rice", article = "de" }
+spullen = { en = "things, stuff", article = "de" }
+tas = { en = "bag", article = "de" }
+telefoon = { en = "phone", article = "de" }
+vloer = { en = "floor", article = "de" }
+zaal = { en = "room", article = "de" }
+vergaderzaal = { en = "meeting room", article = "de" }
+bureau = { en = "desk", article = "het" }
+bureaustoel = { en = "desk chair", article = "de" }
+gesprekje = { en = "dialogue", article = "het" }
+raam = { en = "window", article = "het" }
+snoep = { en = "sweets", article = "het" }
+stopcontact = { en = "socket", article = "het" }
+verkeer = { en = "traffic", article = "het" }
+
+# ===== Adjectives =====
+[adjectives]
+droog = "dry"
+druk = "busy"
+gespannen = "tense"
+nat = "wet"
+onbekend = "unknown"
+ontspannen = "relaxed"
+
+# ===== Other Words =====
+[other_words]
+aangenaam = "pleased to meet you"
+alle = "all"
+alsjeblieft = "please"
+beide = "both"
+circa = "about, approximately"
+dank_u_wel = "thank you"
+eindelijk = "finally"
+he = "isn't it"
+hierheen = "over here"
+net_als = "just like"
+waar_over = "what ... about"
+waar_gaat_het_over = "what is it about?"
+zo = "in a moment"
+
+# ===== Collocations =====
+[collocations]
+een_afspraak_hebben_met = "to have an appointment with"
+op_tijd = "on time"
+
+# ===== Sentences, Questions, and Idioms =====
+[sentences]
+een_moment_graag = "One moment, please"
+even_denken = "Let me think"
+even_kijken = "Let me see"
+geen_dank = "You're welcome"
+ik_heb_geen_idee = "I have no idea"
+over_koetjes_en_kalfjes_praten = "to make small talk"
+ze_komt_eraan = "She's on her way"
+zeg_maar_jij_hoor = "You can say jij to me"

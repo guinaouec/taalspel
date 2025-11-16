@@ -1,0 +1,74 @@
+[hebben]
+en = "to have"
+auxiliary = "hebben"
+past_participle = "gehad"
+
+[doen]
+en = "to do"
+auxiliary = "hebben"
+past_participle = "gedaan"
+
+[krijgen]
+en = "to get"
+auxiliary = "hebben"
+past_participle = "gekregen"
+
+[kijken]
+en = "to look / to watch"
+auxiliary = "hebben"
+past_participle = "gekeken"
+
+[zien]
+en = "to see"
+auxiliary = "hebben"
+past_participle = "gezien"
+
+[kopen]
+en = "to buy"
+auxiliary = "hebben"
+past_participle = "gekocht"
+
+[denken]
+en = "to think"
+auxiliary = "hebben"
+past_participle = "gedacht"
+
+[schrijven]
+en = "to write"
+auxiliary = "hebben"
+past_participle = "geschreven"
+
+[eten]
+en = "to eat"
+auxiliary = "hebben"
+past_participle = "gegeten"
+
+[zijn]
+en = "to be"
+auxiliary = "zijn"
+past_participle = "geweest"
+
+[gaan]
+en = "to go"
+auxiliary = "zijn"
+past_participle = "gegaan"
+
+[komen]
+en = "to come"
+auxiliary = "zijn"
+past_participle = "gekomen"
+
+[blijven]
+en = "to stay"
+auxiliary = "zijn"
+past_participle = "gebleven"
+
+[worden]
+en = "to become"
+auxiliary = "zijn"
+past_participle = "geworden"
+
+[beginnen]
+en = "to begin"
+auxiliary = "zijn"
+past_participle = "begonnen"

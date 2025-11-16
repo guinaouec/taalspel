@@ -1,0 +1,97 @@
+# Hoofdstuk 6 Vocabulary
+
+# ===== Verbs =====
+[verbs]
+bekijken = "to look at"
+huren = "to rent"
+verhuren = "to let, to rent out"
+
+# ===== Nouns =====
+[nouns]
+advertentie = { en = "ad", article = "de" }
+buurt = { en = "neighbourhood", article = "de" }
+douche = { en = "shower", article = "de" }
+etage = { en = "floor", article = "de" }
+flat = { en = "apartment", article = "de" }
+gang = { en = "hallway", article = "de" }
+garage = { en = "garage", article = "de" }
+horeca = { en = "restaurants and bars", article = "de" }
+huurder = { en = "tenant", article = "de" }
+kamer = { en = "room", article = "de" }
+badkamer = { en = "bathroom", article = "de" }
+logerkamer = { en = "guestroom", article = "de" }
+slaapkamer = { en = "bedroom", article = "de" }
+studeerkamer = { en = "study", article = "de" }
+werkkamer = { en = "study, office", article = "de" }
+woonkamer = { en = "living room", article = "de" }
+kelder = { en = "basement, cellar", article = "de" }
+keuken = { en = "kitchen", article = "de" }
+koper = { en = "buyer", article = "de" }
+locatie = { en = "location", article = "de" }
+makelaar = { en = "real estate agent", article = "de" }
+oppervlakte = { en = "surface area", article = "de" }
+ruimte = { en = "space", article = "de" }
+schuur = { en = "shed", article = "de" }
+schuurtje = { en = "garden shed", article = "het" }
+sleutel = { en = "key", article = "de" }
+verhuurder = { en = "landlord, landlady", article = "de" }
+wc = { en = "toilet", article = "de" }
+weg = { en = "road", article = "de" }
+wens = { en = "wish", article = "de" }
+woonwensen = { en = "housing requirements (pl.)", article = "de" }
+wijk = { en = "neighbourhood, district", article = "de" }
+woning = { en = "house", article = "de" }
+zolder = { en = "attic", article = "de" }
+zon = { en = "sun", article = "de" }
+aantal = { en = "number", article = "het" }
+bad = { en = "bath", article = "het" }
+balkon = { en = "balcony", article = "het" }
+detail = { en = "detail", article = "het" }
+dorp = { en = "village, town", article = "het" }
+toilet = { en = "toilet", article = "het" }
+zwembad = { en = "swimming pool", article = "het" }
+
+# ===== Adjectives =====
+[adjectives]
+breed = "wide"
+diep = "deep"
+geacht = "dear"
+gemeubileerd = "furnished"
+gevaarlijk = "dangerous"
+handig = "handy"
+hoog = "high"
+huidig = "current"
+laag = "low"
+ondiep = "shallow; short"
+oud = "old"
+ruim = "spacious"
+smal = "narrow"
+veilig = "safe"
+zwanger = "pregnant"
+
+# ===== Subordinate Conjunctions =====
+[subordinate_conjunctions]
+als = "if, when"
+omdat = "because"
+
+# ===== Other Words =====
+[other_words]
+cm = "centimetre"
+m = "metre"
+m2 = "square metre"
+km = "kilometre"
+boven = "downstairs"
+beneden = "upstairs"
+daarom = "therefore"
+
+# ===== Collocations =====
+[collocations]
+geen_van_beide = "neither"
+in_de_buurt_van = "near, close to"
+in_verwachting_zijn = "to be expecting (a baby)"
+voor_de_deur = "in front of the door"
+de_bus_stopt_voor_de_deur = "The bus stops in front of the door."
+
+# ===== Sentences, Questions, and Idioms =====
+[sentences]
+aangenaam_kennis_te_maken = "Pleased to meet you."
